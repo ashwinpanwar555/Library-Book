@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Seat Booking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>LibraryBook</h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Login</a>
+            <a href="#">Register</a>
+        </nav>
+        <div class="user-profile">
+    <span id="welcomeUser">Welcome, Student</span>
+    <button onclick="logout()">Logout</button>
+</div>
+    </header>
+
+    <main>
+        
+<main class="booking-section">
+    <h1>Book Your Library Seat</h1>
+    <p>Select an available seat from the library map.</p>
+    <div class="booking-details">
+
+    <label for="bookingDate">Select Date:</label>
+    <input type="date" id="bookingDate">
+
+    <label for="bookingTime">Select Time:</label>
+    <input type="time" id="bookingTime">
+
+</div>
+
+    <div class="legend">
+        <span>🟢 Available</span>
+        <span>🔴 Occupied</span>
+        <span>🔵 Selected</span>
+    </div>
+
+    <div class="seat-grid" id="seatGrid">
+    </div>
+
+    <h3 id="selectedSeat">No seat selected</h3>
+
+    <button id="confirmBtn" onclick="confirmBooking()" disabled>
+        Confirm Booking
+    </button>
+
+    <p id="message"></p>
+    <div class="booking-history">
+    <h2>My Bookings</h2>
+    <div id="bookingHistory">
+        No bookings yet.
+    </div>
+    
+</div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+    
